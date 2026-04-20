@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antik Museum</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+
+    <form>
+        <label for="category-select">Vælg Periode</label>
+        <select id="category-select">
+            <option value="Alle">Alle</option>
+            <option value="Oldtid">Oldtid</option>
+            <option value="Vikingetid">Vikingetid</option>
+            <option value="Antikken">Antikken</option>
+            <option value="Bronzealder">Bronzealder</option>
+            <option value="Jernalder">Jernalder</option>
+        </select>
+
+        <label for="gsearch">Søg</label>
+        <input type="search" name="gsearch" id="gsearch">
+        <input type="submit" value="Søg">
+    </form>
+    <section id="exhibition-container">    
+    </section>
+    
+    <script src="js/antik-museum-script.js"></script>
+</body>
+</html>
